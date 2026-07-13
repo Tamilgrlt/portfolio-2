@@ -1,101 +1,43 @@
-# 🌟 Tamilselvan G - Portfolio Website
+# 💼 Personal Portfolio
 
-Welcome to my personal portfolio website! This project showcases my skills, projects, education, internships, certifications, and professional journey as a Java Full Stack Developer.
+## 🌐 Live Demo
 
-## 🚀 Live Preview
+http://127.0.0.1:8082/portfolio.html
 
-Add your portfolio link here:
+## 📖 About
 
-```text
-https://github.com/Tamilgrlt/portfolio-2/new/main?filename=README.md
-```
-
-## 📌 About Me
-
-Hi, I'm **Tamilselvan G**, an MCA student and aspiring Java Full Stack Developer passionate about building responsive web applications and solving real-world problems through technology.
-
-## 🛠️ Technologies Used
-
-- HTML5
-- CSS3
-- JavaScript
-- Responsive Web Design
-- UI/UX Design
+A modern, responsive personal portfolio website showcasing my profile, skills, projects, education, certifications, and contact information. The website is designed with a clean UI, smooth animations, and a mobile-friendly layout.
 
 ## ✨ Features
 
-- Modern and Responsive Design
-- Interactive Animations
-- Professional Profile Section
-- Skills Showcase
-- Project Portfolio
-- Education Timeline
-- Internship Experience
-- Certifications Section
-- Contact Information
-- Mobile-Friendly Layout
+* Responsive Design
+* Modern UI/UX
+* About Me Section
+* Skills Showcase
+* Projects Portfolio
+* Education & Certifications
+* Contact Form
+* Smooth Animations
 
-## 📂 Projects Featured
+## 🛠️ Technologies Used
 
-### 🩺 Kidney Stone Detection Using Machine Learning
-A machine learning-based healthcare project designed to detect kidney stones from medical images and improve diagnostic accuracy.
+* HTML5
+* CSS3
+* JavaScript
+* Bootstrap
 
-### 🌐 Portfolio Website
-Personal portfolio website showcasing skills, projects, certifications, and professional experience.
-
-## 🎓 Education
-
-**Master of Computer Applications (MCA)**  
-Pursuing MCA with a strong focus on software development, web technologies, and machine learning.
-
-## 💼 Experience
-
-### Java Full Stack Development Intern
-- Developed web applications using Java technologies.
-- Worked on frontend and backend development.
-- Improved problem-solving and software engineering skills.
-
-## 🏆 Certifications
-
-- Java Programming
-- Full Stack Development
-- Web Development
-- Additional Technical Certifications
-
-## 📧 Contact
-
-**Email:** tamilselvandev3@gmail.com
-
-**LinkedIn:**  
-https://www.linkedin.com/in/tamilselvan-gt
-
-**GitHub:**  
-https://github.com/YOUR_USERNAME
-
-## ⚙️ Installation
-
-Clone the repository:
+## 🚀 Run Locally
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/portfolio.git
-```
-
-Navigate to the project folder:
-
-```bash
+git clone https://github.com/Tamilgrlt/portfolio.git
 cd portfolio
 ```
 
-Open `index.html` in your browser.
+Open `portfolio.html` in your browser or run it with a local server.
 
-## 🤝 Contributing
+## 👨‍💻 Author
 
-Suggestions and feedback are always welcome.
+**Tamilselvan G**
 
-## 📄 License
-
-This project is open source and available under the MIT License.
-
----
-
-⭐ If you like this project, don't forget to star the repository!
+GitHub: https://github.com/Tamilgrlt
+LinkedIn: https://www.linkedin.com/in/tamilselvan-gt/
